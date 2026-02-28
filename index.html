@@ -1747,29 +1747,8 @@ document.getElementById('modal-overlay').addEventListener('click', function(e) {
   if (e.target === this) closeModal();
 });
 </script>
-<section style="margin-top:40px;padding:20px;background:#f9f3ff;border-radius:15px;">
-  <h2>Ý kiến phản hồi</h2>
-  <textarea id="feedback" placeholder="Nhập ý kiến của bạn tại đây..." 
-    style="width:100%;height:100px;margin-top:10px;padding:10px;border-radius:10px;border:1px solid #ccc;"></textarea>
-  <br><br>
-  <button onclick="saveFeedback()" 
-    style="padding:10px 20px;border:none;border-radius:10px;background:#b799ff;color:white;cursor:pointer;">
-    Gửi phản hồi
-  </button>
-  <p id="feedbackMessage" style="margin-top:10px;color:green;"></p>
-</section>
-
-<script>
-function saveFeedback() {
-  const feedback = document.getElementById("feedback").value;
-  if (feedback.trim() === "") {
-    alert("Vui lòng nhập ý kiến trước khi gửi!");
-    return;
-  }
-  localStorage.setItem("comfytable_feedback", feedback);
-  document.getElementById("feedbackMessage").innerText = "Cảm ơn bạn đã gửi phản hồi!";
-  document.getElementById("feedback").value = "";
-}
-</script>
+  <h2>Gửi phản hồi cho chúng mình</h2>
+<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdkEn5vyhLDr-CrK94Xz-SAkD-JhgwrbdNtfeiy_iDt-JCAXg/viewform?embedded=true" width="640" height="720" frameborder="0" marginheight="0" marginwidth="0">Đang tải…</iframe>
 </body>
 </html>
+
